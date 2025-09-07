@@ -1,0 +1,1 @@
+Compile with javac and include sqlite-jdbc jar in classpath as described in README.

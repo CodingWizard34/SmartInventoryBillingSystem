@@ -1,0 +1,1 @@
+Please download sqlite-jdbc driver jar and place it here or add to classpath. Example: sqlite-jdbc-3.36.0.3.jar
